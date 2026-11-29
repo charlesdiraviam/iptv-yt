@@ -1,44 +1,44 @@
 {
-  "generated_at_utc": "2026-11-03T01:05:20.348680+00:00",
-  "youtube_entries": 42,
+  "generated_at_utc": "2026-11-29T22:47:33.359562+00:00",
+  "youtube_entries": 41,
   "direct_entries": 4,
-  "community_entries": 66,
+  "community_entries": 56,
   "playlists": [
     {
       "file": "tamil_youtube_live.m3u",
-      "entries": 17
+      "entries": 18
     },
     {
       "file": "australian_youtube_live.m3u",
-      "entries": 5
+      "entries": 6
     },
     {
       "file": "uk_youtube_live.m3u",
-      "entries": 8
+      "entries": 6
     },
     {
       "file": "us_youtube_live.m3u",
-      "entries": 12
+      "entries": 11
     },
     {
       "file": "tamil_australian_youtube_live.m3u",
-      "entries": 22
+      "entries": 24
     },
     {
       "file": "english_youtube_live.m3u",
-      "entries": 20
+      "entries": 17
     },
     {
       "file": "all_youtube_live.m3u",
-      "entries": 42
+      "entries": 41
     },
     {
       "file": "all_live.m3u",
-      "entries": 105
+      "entries": 98
     },
     {
       "file": "tamil_live.m3u",
-      "entries": 80
+      "entries": 75
     },
     {
       "file": "tamil_broadcaster_live.m3u",
@@ -46,7 +46,7 @@
     },
     {
       "file": "tamil_iptv_live.m3u",
-      "entries": 66
+      "entries": 56
     }
   ],
   "legacy_playlists": [],
@@ -187,7 +187,7 @@
       "name": "Pattampoochi",
       "region": "Tamil",
       "group": "Kids",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "ChuChuTV Tamil",
@@ -337,7 +337,7 @@
       "name": "Bondi Rescue",
       "region": "Australia",
       "group": "Entertainment",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "The Project",
@@ -493,7 +493,7 @@
       "name": "GB News",
       "region": "UK",
       "group": "News",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "Times Radio",
@@ -583,7 +583,7 @@
       "name": "Thomas & Friends",
       "region": "UK",
       "group": "Kids",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "Morph",
@@ -613,7 +613,7 @@
       "name": "CBS News",
       "region": "US",
       "group": "News",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "LiveNOW from FOX",
@@ -643,7 +643,7 @@
       "name": "Fox News",
       "region": "US",
       "group": "News",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "NASA",
@@ -715,7 +715,7 @@
       "name": "WWE",
       "region": "US",
       "group": "Sports",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "Sesame Street",
@@ -775,7 +775,7 @@
       "name": "AMN TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Aaryaa TV",
@@ -802,12 +802,6 @@
       "status": "included"
     },
     {
-      "name": "Animal Planet",
-      "region": "Tamil",
-      "group": "Entertainment",
-      "status": "omitted"
-    },
-    {
       "name": "Arputhar Yesu TV",
       "region": "Tamil",
       "group": "Entertainment",
@@ -824,12 +818,6 @@
       "region": "Tamil",
       "group": "Entertainment",
       "status": "included"
-    },
-    {
-      "name": "Cartoon Network",
-      "region": "Tamil",
-      "group": "Kids",
-      "status": "omitted"
     },
     {
       "name": "Chithiram",
@@ -868,21 +856,15 @@
       "status": "included"
     },
     {
-      "name": "Discovery Channel",
-      "region": "Tamil",
-      "group": "Entertainment",
-      "status": "omitted"
-    },
-    {
-      "name": "Discovery Kids",
-      "region": "Tamil",
-      "group": "Kids",
-      "status": "omitted"
-    },
-    {
       "name": "EET TV",
       "region": "Tamil",
       "group": "Entertainment",
+      "status": "included"
+    },
+    {
+      "name": "Gem TV",
+      "region": "Tamil",
+      "group": "News",
       "status": "included"
     },
     {
@@ -893,6 +875,12 @@
     },
     {
       "name": "History TV18",
+      "region": "Tamil",
+      "group": "Entertainment",
+      "status": "included"
+    },
+    {
+      "name": "Hosanna TV",
       "region": "Tamil",
       "group": "Entertainment",
       "status": "included"
@@ -913,19 +901,13 @@
       "name": "Imai TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Isai Aruvi",
       "region": "Tamil",
       "group": "Music",
       "status": "included"
-    },
-    {
-      "name": "Jaya Plus",
-      "region": "Tamil",
-      "group": "Entertainment",
-      "status": "omitted"
     },
     {
       "name": "Kalaignar Murasu",
@@ -979,30 +961,12 @@
       "name": "Madha TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
-    },
-    {
-      "name": "Madhimugam TV",
-      "region": "Tamil",
-      "group": "News",
-      "status": "omitted"
-    },
-    {
-      "name": "Mahimai TV",
-      "region": "Tamil",
-      "group": "Entertainment",
       "status": "omitted"
     },
     {
       "name": "Makkal TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
-    },
-    {
-      "name": "Malai Murasu TV",
-      "region": "Tamil",
-      "group": "News",
       "status": "included"
     },
     {
@@ -1027,7 +991,7 @@
       "name": "Moon TV",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "NDTV Good Times",
@@ -1057,7 +1021,7 @@
       "name": "Nambikkai TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "News18 Tamil Nadu",
@@ -1069,7 +1033,7 @@
       "name": "News 7 Tamil",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "News J",
@@ -1081,7 +1045,13 @@
       "name": "News Tamil 24x7",
       "region": "Tamil",
       "group": "News",
-      "status": "omitted"
+      "status": "included"
+    },
+    {
+      "name": "Nijam TV",
+      "region": "Tamil",
+      "group": "Entertainment",
+      "status": "included"
     },
     {
       "name": "OM TV",
@@ -1105,7 +1075,7 @@
       "name": "Polimer News",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Polimer TV",
@@ -1117,7 +1087,7 @@
       "name": "Puthiya Thalaimurai",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Puthiya Thalaimurai Express",
@@ -1159,13 +1129,13 @@
       "name": "Sai TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Sairam TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Sana Plus",
@@ -1204,10 +1174,16 @@
       "status": "included"
     },
     {
+      "name": "Sony Yay!",
+      "region": "Tamil",
+      "group": "Kids",
+      "status": "omitted"
+    },
+    {
       "name": "Sooriyan TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Star Tamil Television",
@@ -1228,12 +1204,6 @@
       "status": "included"
     },
     {
-      "name": "Sun TV",
-      "region": "Tamil",
-      "group": "Entertainment",
-      "status": "omitted"
-    },
-    {
       "name": "Suriya TV",
       "region": "Tamil",
       "group": "Entertainment",
@@ -1243,13 +1213,13 @@
       "name": "Suriyan TV",
       "region": "Tamil",
       "group": "Cinema",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "Tamil Janam",
       "region": "Tamil",
       "group": "News",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "TamilVision-TV",
@@ -1279,7 +1249,7 @@
       "name": "Thanthi TV",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Thendral TV",
@@ -1312,21 +1282,9 @@
       "status": "included"
     },
     {
-      "name": "Vasanth TV",
-      "region": "Tamil",
-      "group": "Entertainment",
-      "status": "included"
-    },
-    {
       "name": "Velicham TV",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
-    },
-    {
-      "name": "Vendhar TV",
-      "region": "Tamil",
-      "group": "Entertainment",
       "status": "included"
     },
     {
@@ -1351,24 +1309,18 @@
       "name": "Zee Tamil",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
-    },
-    {
-      "name": "Zee Tamil News",
-      "region": "Tamil",
-      "group": "News",
       "status": "omitted"
     }
   ],
   "youtube_diagnostics": {
     "statuses": {
-      "included": 42,
-      "no_current_live_broadcast": 61,
+      "included": 41,
+      "no_current_live_broadcast": 62,
       "no_streams_tab": 12
     },
     "stages": {
       "listing": 103,
-      "inclusion": 42
+      "inclusion": 41
     },
     "codes": {
       "other_extraction_error": 13
@@ -1376,39 +1328,40 @@
   },
   "iptv_discovery": {
     "schema_version": 1,
-    "generated_at_utc": "2026-11-03T01:06:40.454797+00:00",
+    "generated_at_utc": "2026-11-29T22:48:51.180169+00:00",
     "catalogs": [
       {
         "id": "iptv_org_channels",
         "status": "ok",
-        "entries": 31724
+        "entries": 31976
       },
       {
         "id": "iptv_org_feeds",
         "status": "ok",
-        "entries": 45362
+        "entries": 45570
       },
       {
         "id": "iptv_org_tamil",
         "status": "ok",
-        "entries": 124
+        "entries": 105
       },
       {
         "id": "free_tv",
         "status": "ok",
-        "entries": 2065
+        "entries": 2190
       }
     ],
-    "candidate_channels": 99,
-    "candidate_streams": 103,
-    "included": 66,
-    "omitted": 33,
+    "candidate_channels": 91,
+    "candidate_streams": 94,
+    "included": 56,
+    "omitted": 35,
     "reasons": {
-      "http_error": 8,
-      "included": 66,
-      "network_error": 8,
-      "no_accessible_variant": 17
+      "encrypted_stream_omitted": 1,
+      "http_error": 4,
+      "included": 56,
+      "network_error": 9,
+      "no_accessible_variant": 21
     },
-    "added_to_all_live": 59
+    "added_to_all_live": 53
   }
 }
