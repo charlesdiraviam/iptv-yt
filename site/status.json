@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T22:52:01.308228+00:00",
+  "generated_at_utc": "2026-11-30T03:31:46.375336+00:00",
   "youtube_entries": 41,
   "direct_entries": 4,
   "community_entries": 56,
@@ -1328,7 +1328,7 @@
   },
   "iptv_discovery": {
     "schema_version": 1,
-    "generated_at_utc": "2026-11-29T22:53:14.429734+00:00",
+    "generated_at_utc": "2026-11-30T03:33:00.608034+00:00",
     "catalogs": [
       {
         "id": "iptv_org_channels",
@@ -1357,10 +1357,11 @@
     "omitted": 35,
     "reasons": {
       "encrypted_stream_omitted": 1,
-      "http_error": 4,
+      "http_error": 3,
       "included": 56,
       "network_error": 9,
-      "no_accessible_variant": 21
+      "no_accessible_variant": 21,
+      "not_an_hls_manifest": 1
     },
     "added_to_all_live": 53
   }
