@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-11-30T03:31:46.375336+00:00",
-  "youtube_entries": 41,
+  "generated_at_utc": "2026-11-30T15:37:52.813874+00:00",
+  "youtube_entries": 43,
   "direct_entries": 4,
-  "community_entries": 56,
+  "community_entries": 57,
   "playlists": [
     {
       "file": "tamil_youtube_live.m3u",
-      "entries": 18
+      "entries": 17
     },
     {
       "file": "australian_youtube_live.m3u",
@@ -14,31 +14,31 @@
     },
     {
       "file": "uk_youtube_live.m3u",
-      "entries": 6
+      "entries": 7
     },
     {
       "file": "us_youtube_live.m3u",
-      "entries": 11
+      "entries": 13
     },
     {
       "file": "tamil_australian_youtube_live.m3u",
-      "entries": 24
+      "entries": 23
     },
     {
       "file": "english_youtube_live.m3u",
-      "entries": 17
+      "entries": 20
     },
     {
       "file": "all_youtube_live.m3u",
-      "entries": 41
+      "entries": 43
     },
     {
       "file": "all_live.m3u",
-      "entries": 98
+      "entries": 100
     },
     {
       "file": "tamil_live.m3u",
-      "entries": 75
+      "entries": 74
     },
     {
       "file": "tamil_broadcaster_live.m3u",
@@ -46,7 +46,7 @@
     },
     {
       "file": "tamil_iptv_live.m3u",
-      "entries": 56
+      "entries": 57
     }
   ],
   "legacy_playlists": [],
@@ -187,7 +187,7 @@
       "name": "Pattampoochi",
       "region": "Tamil",
       "group": "Kids",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "ChuChuTV Tamil",
@@ -505,7 +505,7 @@
       "name": "ITV News",
       "region": "UK",
       "group": "News",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "Channel 4 News",
@@ -613,7 +613,7 @@
       "name": "CBS News",
       "region": "US",
       "group": "News",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "LiveNOW from FOX",
@@ -637,7 +637,7 @@
       "name": "PBS NewsHour",
       "region": "US",
       "group": "News",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "Fox News",
@@ -901,7 +901,7 @@
       "name": "Imai TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "Isai Aruvi",
@@ -931,7 +931,7 @@
       "name": "Life TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "MK Six",
@@ -1027,7 +1027,7 @@
       "name": "News18 Tamil Nadu",
       "region": "Tamil",
       "group": "News",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "News 7 Tamil",
@@ -1314,13 +1314,13 @@
   ],
   "youtube_diagnostics": {
     "statuses": {
-      "included": 41,
-      "no_current_live_broadcast": 62,
+      "included": 43,
+      "no_current_live_broadcast": 60,
       "no_streams_tab": 12
     },
     "stages": {
       "listing": 103,
-      "inclusion": 41
+      "inclusion": 43
     },
     "codes": {
       "other_extraction_error": 13
@@ -1328,17 +1328,17 @@
   },
   "iptv_discovery": {
     "schema_version": 1,
-    "generated_at_utc": "2026-11-30T03:33:00.608034+00:00",
+    "generated_at_utc": "2026-11-30T15:39:01.077342+00:00",
     "catalogs": [
       {
         "id": "iptv_org_channels",
         "status": "ok",
-        "entries": 31976
+        "entries": 31983
       },
       {
         "id": "iptv_org_feeds",
         "status": "ok",
-        "entries": 45570
+        "entries": 45580
       },
       {
         "id": "iptv_org_tamil",
@@ -1353,15 +1353,13 @@
     ],
     "candidate_channels": 91,
     "candidate_streams": 94,
-    "included": 56,
-    "omitted": 35,
+    "included": 57,
+    "omitted": 34,
     "reasons": {
-      "encrypted_stream_omitted": 1,
-      "http_error": 3,
-      "included": 56,
+      "http_error": 5,
+      "included": 57,
       "network_error": 9,
-      "no_accessible_variant": 21,
-      "not_an_hls_manifest": 1
+      "no_accessible_variant": 20
     },
     "added_to_all_live": 53
   }
