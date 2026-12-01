@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-11-30T15:37:52.813874+00:00",
-  "youtube_entries": 43,
+  "generated_at_utc": "2026-12-01T06:59:14.151397+00:00",
+  "youtube_entries": 48,
   "direct_entries": 4,
-  "community_entries": 57,
+  "community_entries": 56,
   "playlists": [
     {
       "file": "tamil_youtube_live.m3u",
-      "entries": 17
+      "entries": 22
     },
     {
       "file": "australian_youtube_live.m3u",
@@ -14,15 +14,15 @@
     },
     {
       "file": "uk_youtube_live.m3u",
-      "entries": 7
+      "entries": 6
     },
     {
       "file": "us_youtube_live.m3u",
-      "entries": 13
+      "entries": 14
     },
     {
       "file": "tamil_australian_youtube_live.m3u",
-      "entries": 23
+      "entries": 28
     },
     {
       "file": "english_youtube_live.m3u",
@@ -30,15 +30,15 @@
     },
     {
       "file": "all_youtube_live.m3u",
-      "entries": 43
+      "entries": 48
     },
     {
       "file": "all_live.m3u",
-      "entries": 100
+      "entries": 105
     },
     {
       "file": "tamil_live.m3u",
-      "entries": 74
+      "entries": 79
     },
     {
       "file": "tamil_broadcaster_live.m3u",
@@ -46,7 +46,7 @@
     },
     {
       "file": "tamil_iptv_live.m3u",
-      "entries": 57
+      "entries": 56
     }
   ],
   "legacy_playlists": [],
@@ -97,7 +97,7 @@
       "name": "Dinamalar",
       "region": "Tamil",
       "group": "News",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "News18 Tamil Nadu",
@@ -145,7 +145,7 @@
       "name": "Zee Tamil News",
       "region": "Tamil",
       "group": "News",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "Chanakyaa",
@@ -175,7 +175,7 @@
       "name": "DD Tamil News",
       "region": "Tamil",
       "group": "News",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "Tridev Tamil Rhymes",
@@ -241,7 +241,7 @@
       "name": "DD Tamil",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "Vendhar TV",
@@ -259,7 +259,7 @@
       "name": "Peppers TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "Star Sports Tamil",
@@ -505,7 +505,7 @@
       "name": "ITV News",
       "region": "UK",
       "group": "News",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "Channel 4 News",
@@ -715,7 +715,7 @@
       "name": "WWE",
       "region": "US",
       "group": "Sports",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "Sesame Street",
@@ -769,12 +769,6 @@
       "name": "7S Music",
       "region": "Tamil",
       "group": "Music",
-      "status": "omitted"
-    },
-    {
-      "name": "AMN TV",
-      "region": "Tamil",
-      "group": "Entertainment",
       "status": "omitted"
     },
     {
@@ -931,7 +925,7 @@
       "name": "Life TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "MK Six",
@@ -1027,7 +1021,7 @@
       "name": "News18 Tamil Nadu",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "News 7 Tamil",
@@ -1057,7 +1051,7 @@
       "name": "OM TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Oli TV",
@@ -1172,12 +1166,6 @@
       "region": "Tamil",
       "group": "Entertainment",
       "status": "included"
-    },
-    {
-      "name": "Sony Yay!",
-      "region": "Tamil",
-      "group": "Kids",
-      "status": "omitted"
     },
     {
       "name": "Sooriyan TV",
@@ -1304,23 +1292,17 @@
       "region": "Tamil",
       "group": "Entertainment",
       "status": "omitted"
-    },
-    {
-      "name": "Zee Tamil",
-      "region": "Tamil",
-      "group": "Entertainment",
-      "status": "omitted"
     }
   ],
   "youtube_diagnostics": {
     "statuses": {
-      "included": 43,
-      "no_current_live_broadcast": 60,
+      "included": 48,
+      "no_current_live_broadcast": 55,
       "no_streams_tab": 12
     },
     "stages": {
       "listing": 103,
-      "inclusion": 43
+      "inclusion": 48
     },
     "codes": {
       "other_extraction_error": 13
@@ -1328,7 +1310,7 @@
   },
   "iptv_discovery": {
     "schema_version": 1,
-    "generated_at_utc": "2026-11-30T15:39:01.077342+00:00",
+    "generated_at_utc": "2026-12-01T07:00:26.536960+00:00",
     "catalogs": [
       {
         "id": "iptv_org_channels",
@@ -1343,7 +1325,7 @@
       {
         "id": "iptv_org_tamil",
         "status": "ok",
-        "entries": 105
+        "entries": 101
       },
       {
         "id": "free_tv",
@@ -1351,14 +1333,14 @@
         "entries": 2190
       }
     ],
-    "candidate_channels": 91,
-    "candidate_streams": 94,
-    "included": 57,
-    "omitted": 34,
+    "candidate_channels": 88,
+    "candidate_streams": 91,
+    "included": 56,
+    "omitted": 32,
     "reasons": {
-      "http_error": 5,
-      "included": 57,
-      "network_error": 9,
+      "http_error": 4,
+      "included": 56,
+      "network_error": 8,
       "no_accessible_variant": 20
     },
     "added_to_all_live": 53
