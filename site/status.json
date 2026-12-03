@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-02T05:54:01.013036+00:00",
-  "youtube_entries": 44,
+  "generated_at_utc": "2026-12-03T07:39:37.852510+00:00",
+  "youtube_entries": 45,
   "direct_entries": 4,
-  "community_entries": 56,
+  "community_entries": 52,
   "playlists": [
     {
       "file": "tamil_youtube_live.m3u",
@@ -18,7 +18,7 @@
     },
     {
       "file": "us_youtube_live.m3u",
-      "entries": 12
+      "entries": 13
     },
     {
       "file": "tamil_australian_youtube_live.m3u",
@@ -26,19 +26,19 @@
     },
     {
       "file": "english_youtube_live.m3u",
-      "entries": 18
+      "entries": 19
     },
     {
       "file": "all_youtube_live.m3u",
-      "entries": 44
+      "entries": 45
     },
     {
       "file": "all_live.m3u",
-      "entries": 101
+      "entries": 98
     },
     {
       "file": "tamil_live.m3u",
-      "entries": 77
+      "entries": 73
     },
     {
       "file": "tamil_broadcaster_live.m3u",
@@ -46,7 +46,7 @@
     },
     {
       "file": "tamil_iptv_live.m3u",
-      "entries": 56
+      "entries": 52
     }
   ],
   "legacy_playlists": [],
@@ -145,7 +145,7 @@
       "name": "Zee Tamil News",
       "region": "Tamil",
       "group": "News",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "Chanakyaa",
@@ -187,7 +187,7 @@
       "name": "Pattampoochi",
       "region": "Tamil",
       "group": "Kids",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "ChuChuTV Tamil",
@@ -715,7 +715,7 @@
       "name": "WWE",
       "region": "US",
       "group": "Sports",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "Sesame Street",
@@ -895,7 +895,7 @@
       "name": "Imai TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Isai Aruvi",
@@ -1045,7 +1045,7 @@
       "name": "Nijam TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "OM TV",
@@ -1057,7 +1057,7 @@
       "name": "Oli TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Peppers TV",
@@ -1189,7 +1189,7 @@
       "name": "Subin TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Suriya TV",
@@ -1296,13 +1296,13 @@
   ],
   "youtube_diagnostics": {
     "statuses": {
-      "included": 44,
-      "no_current_live_broadcast": 59,
+      "included": 45,
+      "no_current_live_broadcast": 58,
       "no_streams_tab": 12
     },
     "stages": {
       "listing": 103,
-      "inclusion": 44
+      "inclusion": 45
     },
     "codes": {
       "other_extraction_error": 13
@@ -1310,17 +1310,17 @@
   },
   "iptv_discovery": {
     "schema_version": 1,
-    "generated_at_utc": "2026-12-02T05:55:21.417503+00:00",
+    "generated_at_utc": "2026-12-03T07:40:46.781408+00:00",
     "catalogs": [
       {
         "id": "iptv_org_channels",
         "status": "ok",
-        "entries": 31999
+        "entries": 32001
       },
       {
         "id": "iptv_org_feeds",
         "status": "ok",
-        "entries": 45598
+        "entries": 45600
       },
       {
         "id": "iptv_org_tamil",
@@ -1335,14 +1335,15 @@
     ],
     "candidate_channels": 88,
     "candidate_streams": 91,
-    "included": 56,
-    "omitted": 32,
+    "included": 52,
+    "omitted": 36,
     "reasons": {
-      "http_error": 4,
-      "included": 56,
-      "network_error": 8,
-      "no_accessible_variant": 20
+      "http_error": 5,
+      "included": 52,
+      "network_error": 9,
+      "no_accessible_variant": 21,
+      "not_an_hls_manifest": 1
     },
-    "added_to_all_live": 53
+    "added_to_all_live": 49
   }
 }
