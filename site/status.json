@@ -1,16 +1,16 @@
 {
-  "generated_at_utc": "2026-12-03T07:39:37.852510+00:00",
-  "youtube_entries": 45,
+  "generated_at_utc": "2026-12-04T06:53:53.649626+00:00",
+  "youtube_entries": 47,
   "direct_entries": 4,
-  "community_entries": 52,
+  "community_entries": 56,
   "playlists": [
     {
       "file": "tamil_youtube_live.m3u",
-      "entries": 20
+      "entries": 22
     },
     {
       "file": "australian_youtube_live.m3u",
-      "entries": 6
+      "entries": 5
     },
     {
       "file": "uk_youtube_live.m3u",
@@ -18,27 +18,27 @@
     },
     {
       "file": "us_youtube_live.m3u",
-      "entries": 13
+      "entries": 14
     },
     {
       "file": "tamil_australian_youtube_live.m3u",
-      "entries": 26
+      "entries": 27
     },
     {
       "file": "english_youtube_live.m3u",
-      "entries": 19
+      "entries": 20
     },
     {
       "file": "all_youtube_live.m3u",
-      "entries": 45
+      "entries": 47
     },
     {
       "file": "all_live.m3u",
-      "entries": 98
+      "entries": 103
     },
     {
       "file": "tamil_live.m3u",
-      "entries": 73
+      "entries": 78
     },
     {
       "file": "tamil_broadcaster_live.m3u",
@@ -46,7 +46,7 @@
     },
     {
       "file": "tamil_iptv_live.m3u",
-      "entries": 52
+      "entries": 56
     }
   ],
   "legacy_playlists": [],
@@ -241,7 +241,7 @@
       "name": "DD Tamil",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "Vendhar TV",
@@ -259,7 +259,7 @@
       "name": "Peppers TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "Star Sports Tamil",
@@ -337,7 +337,7 @@
       "name": "Bondi Rescue",
       "region": "Australia",
       "group": "Entertainment",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "The Project",
@@ -637,7 +637,7 @@
       "name": "PBS NewsHour",
       "region": "US",
       "group": "News",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "Fox News",
@@ -865,7 +865,7 @@
       "name": "Hebron TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "History TV18",
@@ -883,19 +883,19 @@
       "name": "IBC Bakthi",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "IBC Tamil",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "Imai TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "Isai Aruvi",
@@ -1045,19 +1045,19 @@
       "name": "Nijam TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "OM TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "Oli TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "Peppers TV",
@@ -1201,7 +1201,7 @@
       "name": "Suriyan TV",
       "region": "Tamil",
       "group": "Cinema",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Tamil Janam",
@@ -1296,31 +1296,31 @@
   ],
   "youtube_diagnostics": {
     "statuses": {
-      "included": 45,
-      "no_current_live_broadcast": 58,
+      "included": 47,
+      "no_current_live_broadcast": 56,
       "no_streams_tab": 12
     },
     "stages": {
       "listing": 103,
-      "inclusion": 45
+      "inclusion": 47
     },
     "codes": {
-      "other_extraction_error": 13
+      "other_extraction_error": 14
     }
   },
   "iptv_discovery": {
     "schema_version": 1,
-    "generated_at_utc": "2026-12-03T07:40:46.781408+00:00",
+    "generated_at_utc": "2026-12-04T06:55:07.854849+00:00",
     "catalogs": [
       {
         "id": "iptv_org_channels",
         "status": "ok",
-        "entries": 32001
+        "entries": 32002
       },
       {
         "id": "iptv_org_feeds",
         "status": "ok",
-        "entries": 45600
+        "entries": 45601
       },
       {
         "id": "iptv_org_tamil",
@@ -1335,15 +1335,14 @@
     ],
     "candidate_channels": 88,
     "candidate_streams": 91,
-    "included": 52,
-    "omitted": 36,
+    "included": 56,
+    "omitted": 32,
     "reasons": {
       "http_error": 5,
-      "included": 52,
-      "network_error": 9,
-      "no_accessible_variant": 21,
-      "not_an_hls_manifest": 1
+      "included": 56,
+      "network_error": 6,
+      "no_accessible_variant": 21
     },
-    "added_to_all_live": 49
+    "added_to_all_live": 52
   }
 }
