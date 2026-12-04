@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-04T06:53:53.649626+00:00",
-  "youtube_entries": 47,
+  "generated_at_utc": "2026-12-04T17:06:17.123877+00:00",
+  "youtube_entries": 41,
   "direct_entries": 4,
-  "community_entries": 56,
+  "community_entries": 54,
   "playlists": [
     {
       "file": "tamil_youtube_live.m3u",
-      "entries": 22
+      "entries": 17
     },
     {
       "file": "australian_youtube_live.m3u",
@@ -18,27 +18,27 @@
     },
     {
       "file": "us_youtube_live.m3u",
-      "entries": 14
+      "entries": 13
     },
     {
       "file": "tamil_australian_youtube_live.m3u",
-      "entries": 27
+      "entries": 22
     },
     {
       "file": "english_youtube_live.m3u",
-      "entries": 20
+      "entries": 19
     },
     {
       "file": "all_youtube_live.m3u",
-      "entries": 47
+      "entries": 41
     },
     {
       "file": "all_live.m3u",
-      "entries": 103
+      "entries": 95
     },
     {
       "file": "tamil_live.m3u",
-      "entries": 78
+      "entries": 71
     },
     {
       "file": "tamil_broadcaster_live.m3u",
@@ -46,7 +46,7 @@
     },
     {
       "file": "tamil_iptv_live.m3u",
-      "entries": 56
+      "entries": 54
     }
   ],
   "legacy_playlists": [],
@@ -97,7 +97,7 @@
       "name": "Dinamalar",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "News18 Tamil Nadu",
@@ -145,7 +145,7 @@
       "name": "Zee Tamil News",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "Chanakyaa",
@@ -175,7 +175,7 @@
       "name": "DD Tamil News",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "Tridev Tamil Rhymes",
@@ -241,7 +241,7 @@
       "name": "DD Tamil",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "Vendhar TV",
@@ -259,7 +259,7 @@
       "name": "Peppers TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "Star Sports Tamil",
@@ -637,7 +637,7 @@
       "name": "PBS NewsHour",
       "region": "US",
       "group": "News",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "Fox News",
@@ -895,7 +895,7 @@
       "name": "Imai TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Isai Aruvi",
@@ -967,7 +967,7 @@
       "name": "Marutam TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Mei Alai TV",
@@ -1111,7 +1111,7 @@
       "name": "Raj TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "SVBC 2",
@@ -1201,7 +1201,7 @@
       "name": "Suriyan TV",
       "region": "Tamil",
       "group": "Cinema",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "Tamil Janam",
@@ -1296,21 +1296,21 @@
   ],
   "youtube_diagnostics": {
     "statuses": {
-      "included": 47,
-      "no_current_live_broadcast": 56,
+      "included": 41,
+      "no_current_live_broadcast": 62,
       "no_streams_tab": 12
     },
     "stages": {
       "listing": 103,
-      "inclusion": 47
+      "inclusion": 41
     },
     "codes": {
-      "other_extraction_error": 14
+      "other_extraction_error": 13
     }
   },
   "iptv_discovery": {
     "schema_version": 1,
-    "generated_at_utc": "2026-12-04T06:55:07.854849+00:00",
+    "generated_at_utc": "2026-12-04T17:07:31.935514+00:00",
     "catalogs": [
       {
         "id": "iptv_org_channels",
@@ -1335,14 +1335,14 @@
     ],
     "candidate_channels": 88,
     "candidate_streams": 91,
-    "included": 56,
-    "omitted": 32,
+    "included": 54,
+    "omitted": 34,
     "reasons": {
-      "http_error": 5,
-      "included": 56,
+      "http_error": 7,
+      "included": 54,
       "network_error": 6,
       "no_accessible_variant": 21
     },
-    "added_to_all_live": 52
+    "added_to_all_live": 50
   }
 }
