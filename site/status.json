@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-04T17:06:17.123877+00:00",
-  "youtube_entries": 41,
+  "generated_at_utc": "2026-12-05T01:03:49.669138+00:00",
+  "youtube_entries": 42,
   "direct_entries": 4,
-  "community_entries": 54,
+  "community_entries": 52,
   "playlists": [
     {
       "file": "tamil_youtube_live.m3u",
@@ -18,7 +18,7 @@
     },
     {
       "file": "us_youtube_live.m3u",
-      "entries": 13
+      "entries": 14
     },
     {
       "file": "tamil_australian_youtube_live.m3u",
@@ -26,19 +26,19 @@
     },
     {
       "file": "english_youtube_live.m3u",
-      "entries": 19
+      "entries": 20
     },
     {
       "file": "all_youtube_live.m3u",
-      "entries": 41
+      "entries": 42
     },
     {
       "file": "all_live.m3u",
-      "entries": 95
+      "entries": 94
     },
     {
       "file": "tamil_live.m3u",
-      "entries": 71
+      "entries": 69
     },
     {
       "file": "tamil_broadcaster_live.m3u",
@@ -46,7 +46,7 @@
     },
     {
       "file": "tamil_iptv_live.m3u",
-      "entries": 54
+      "entries": 52
     }
   ],
   "legacy_playlists": [],
@@ -637,7 +637,7 @@
       "name": "PBS NewsHour",
       "region": "US",
       "group": "News",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "Fox News",
@@ -1009,7 +1009,7 @@
       "name": "NTC TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Nambikkai TV",
@@ -1045,7 +1045,7 @@
       "name": "Nijam TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "OM TV",
@@ -1296,13 +1296,13 @@
   ],
   "youtube_diagnostics": {
     "statuses": {
-      "included": 41,
-      "no_current_live_broadcast": 62,
+      "included": 42,
+      "no_current_live_broadcast": 61,
       "no_streams_tab": 12
     },
     "stages": {
       "listing": 103,
-      "inclusion": 41
+      "inclusion": 42
     },
     "codes": {
       "other_extraction_error": 13
@@ -1310,7 +1310,7 @@
   },
   "iptv_discovery": {
     "schema_version": 1,
-    "generated_at_utc": "2026-12-04T17:07:31.935514+00:00",
+    "generated_at_utc": "2026-12-05T01:05:08.009647+00:00",
     "catalogs": [
       {
         "id": "iptv_org_channels",
@@ -1335,14 +1335,15 @@
     ],
     "candidate_channels": 88,
     "candidate_streams": 91,
-    "included": 54,
-    "omitted": 34,
+    "included": 52,
+    "omitted": 36,
     "reasons": {
       "http_error": 7,
-      "included": 54,
-      "network_error": 6,
-      "no_accessible_variant": 21
+      "included": 52,
+      "network_error": 11,
+      "no_accessible_variant": 17,
+      "not_an_hls_manifest": 1
     },
-    "added_to_all_live": 50
+    "added_to_all_live": 48
   }
 }
