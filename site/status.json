@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-05T10:52:40.858727+00:00",
-  "youtube_entries": 43,
+  "generated_at_utc": "2026-12-05T20:38:47.683522+00:00",
+  "youtube_entries": 41,
   "direct_entries": 4,
-  "community_entries": 54,
+  "community_entries": 53,
   "playlists": [
     {
       "file": "tamil_youtube_live.m3u",
-      "entries": 19
+      "entries": 17
     },
     {
       "file": "australian_youtube_live.m3u",
@@ -22,7 +22,7 @@
     },
     {
       "file": "tamil_australian_youtube_live.m3u",
-      "entries": 24
+      "entries": 22
     },
     {
       "file": "english_youtube_live.m3u",
@@ -30,15 +30,15 @@
     },
     {
       "file": "all_youtube_live.m3u",
-      "entries": 43
+      "entries": 41
     },
     {
       "file": "all_live.m3u",
-      "entries": 97
+      "entries": 94
     },
     {
       "file": "tamil_live.m3u",
-      "entries": 73
+      "entries": 70
     },
     {
       "file": "tamil_broadcaster_live.m3u",
@@ -46,7 +46,7 @@
     },
     {
       "file": "tamil_iptv_live.m3u",
-      "entries": 54
+      "entries": 53
     }
   ],
   "legacy_playlists": [],
@@ -97,7 +97,7 @@
       "name": "Dinamalar",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "News18 Tamil Nadu",
@@ -145,7 +145,7 @@
       "name": "Zee Tamil News",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "Chanakyaa",
@@ -859,7 +859,7 @@
       "name": "Gem TV",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Hebron TV",
@@ -895,7 +895,7 @@
       "name": "Imai TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Isai Aruvi",
@@ -1009,7 +1009,7 @@
       "name": "NTC TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Nambikkai TV",
@@ -1045,19 +1045,19 @@
       "name": "Nijam TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "OM TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "Oli TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "Peppers TV",
@@ -1159,7 +1159,7 @@
       "name": "Shakthi TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Sirippoli TV",
@@ -1296,21 +1296,22 @@
   ],
   "youtube_diagnostics": {
     "statuses": {
-      "included": 43,
-      "no_current_live_broadcast": 60,
+      "included": 41,
+      "no_current_live_broadcast": 62,
       "no_streams_tab": 12
     },
     "stages": {
       "listing": 103,
-      "inclusion": 43
+      "download_error": 1,
+      "inclusion": 41
     },
     "codes": {
-      "other_extraction_error": 13
+      "other_extraction_error": 14
     }
   },
   "iptv_discovery": {
     "schema_version": 1,
-    "generated_at_utc": "2026-12-05T10:53:47.468135+00:00",
+    "generated_at_utc": "2026-12-05T20:39:59.993723+00:00",
     "catalogs": [
       {
         "id": "iptv_org_channels",
@@ -1335,15 +1336,15 @@
     ],
     "candidate_channels": 88,
     "candidate_streams": 91,
-    "included": 54,
-    "omitted": 34,
+    "included": 53,
+    "omitted": 35,
     "reasons": {
       "dns_resolution_failed": 1,
-      "http_error": 7,
-      "included": 54,
+      "http_error": 8,
+      "included": 53,
       "network_error": 6,
       "no_accessible_variant": 20
     },
-    "added_to_all_live": 50
+    "added_to_all_live": 49
   }
 }
