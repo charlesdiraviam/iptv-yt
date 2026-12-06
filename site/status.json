@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-06T13:40:02.897956+00:00",
-  "youtube_entries": 43,
+  "generated_at_utc": "2026-12-06T21:58:03.305931+00:00",
+  "youtube_entries": 41,
   "direct_entries": 4,
-  "community_entries": 53,
+  "community_entries": 57,
   "playlists": [
     {
       "file": "tamil_youtube_live.m3u",
-      "entries": 20
+      "entries": 18
     },
     {
       "file": "australian_youtube_live.m3u",
@@ -22,7 +22,7 @@
     },
     {
       "file": "tamil_australian_youtube_live.m3u",
-      "entries": 25
+      "entries": 23
     },
     {
       "file": "english_youtube_live.m3u",
@@ -30,15 +30,15 @@
     },
     {
       "file": "all_youtube_live.m3u",
-      "entries": 43
+      "entries": 41
     },
     {
       "file": "all_live.m3u",
-      "entries": 96
+      "entries": 98
     },
     {
       "file": "tamil_live.m3u",
-      "entries": 73
+      "entries": 75
     },
     {
       "file": "tamil_broadcaster_live.m3u",
@@ -46,7 +46,7 @@
     },
     {
       "file": "tamil_iptv_live.m3u",
-      "entries": 53
+      "entries": 57
     }
   ],
   "legacy_playlists": [],
@@ -97,7 +97,7 @@
       "name": "Dinamalar",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "News18 Tamil Nadu",
@@ -145,7 +145,7 @@
       "name": "Zee Tamil News",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "Chanakyaa",
@@ -175,7 +175,7 @@
       "name": "DD Tamil News",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "Tridev Tamil Rhymes",
@@ -187,7 +187,7 @@
       "name": "Pattampoochi",
       "region": "Tamil",
       "group": "Kids",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "ChuChuTV Tamil",
@@ -931,7 +931,7 @@
       "name": "ME24 Tamil",
       "region": "Tamil",
       "group": "News",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "MK Six",
@@ -1057,13 +1057,13 @@
       "name": "OM TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "Oli TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "Peppers TV",
@@ -1207,7 +1207,7 @@
       "name": "Suriyan TV",
       "region": "Tamil",
       "group": "Cinema",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "Tamil Janam",
@@ -1302,13 +1302,13 @@
   ],
   "youtube_diagnostics": {
     "statuses": {
-      "included": 43,
-      "no_current_live_broadcast": 60,
+      "included": 41,
+      "no_current_live_broadcast": 62,
       "no_streams_tab": 12
     },
     "stages": {
       "listing": 103,
-      "inclusion": 43
+      "inclusion": 41
     },
     "codes": {
       "other_extraction_error": 13
@@ -1316,7 +1316,7 @@
   },
   "iptv_discovery": {
     "schema_version": 1,
-    "generated_at_utc": "2026-12-06T13:41:15.786379+00:00",
+    "generated_at_utc": "2026-12-06T21:59:17.605433+00:00",
     "catalogs": [
       {
         "id": "iptv_org_channels",
@@ -1341,15 +1341,15 @@
     ],
     "candidate_channels": 89,
     "candidate_streams": 92,
-    "included": 53,
-    "omitted": 36,
+    "included": 57,
+    "omitted": 32,
     "reasons": {
       "dns_resolution_failed": 1,
-      "http_error": 10,
-      "included": 53,
+      "http_error": 6,
+      "included": 57,
       "network_error": 5,
       "no_accessible_variant": 20
     },
-    "added_to_all_live": 49
+    "added_to_all_live": 53
   }
 }
