@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-06T03:20:01.677408+00:00",
-  "youtube_entries": 40,
+  "generated_at_utc": "2026-12-06T13:40:02.897956+00:00",
+  "youtube_entries": 43,
   "direct_entries": 4,
-  "community_entries": 55,
+  "community_entries": 53,
   "playlists": [
     {
       "file": "tamil_youtube_live.m3u",
-      "entries": 17
+      "entries": 20
     },
     {
       "file": "australian_youtube_live.m3u",
@@ -22,7 +22,7 @@
     },
     {
       "file": "tamil_australian_youtube_live.m3u",
-      "entries": 22
+      "entries": 25
     },
     {
       "file": "english_youtube_live.m3u",
@@ -30,15 +30,15 @@
     },
     {
       "file": "all_youtube_live.m3u",
-      "entries": 40
+      "entries": 43
     },
     {
       "file": "all_live.m3u",
-      "entries": 95
+      "entries": 96
     },
     {
       "file": "tamil_live.m3u",
-      "entries": 72
+      "entries": 73
     },
     {
       "file": "tamil_broadcaster_live.m3u",
@@ -46,7 +46,7 @@
     },
     {
       "file": "tamil_iptv_live.m3u",
-      "entries": 55
+      "entries": 53
     }
   ],
   "legacy_playlists": [],
@@ -97,7 +97,7 @@
       "name": "Dinamalar",
       "region": "Tamil",
       "group": "News",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "News18 Tamil Nadu",
@@ -145,7 +145,7 @@
       "name": "Zee Tamil News",
       "region": "Tamil",
       "group": "News",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "Chanakyaa",
@@ -175,7 +175,7 @@
       "name": "DD Tamil News",
       "region": "Tamil",
       "group": "News",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "Tridev Tamil Rhymes",
@@ -895,7 +895,7 @@
       "name": "Imai TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Isai Aruvi",
@@ -931,7 +931,7 @@
       "name": "ME24 Tamil",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "MK Six",
@@ -1015,7 +1015,7 @@
       "name": "NTC TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "Nambikkai TV",
@@ -1057,7 +1057,7 @@
       "name": "OM TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Oli TV",
@@ -1165,7 +1165,7 @@
       "name": "Shakthi TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "Sirippoli TV",
@@ -1207,7 +1207,7 @@
       "name": "Suriyan TV",
       "region": "Tamil",
       "group": "Cinema",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Tamil Janam",
@@ -1302,13 +1302,13 @@
   ],
   "youtube_diagnostics": {
     "statuses": {
-      "included": 40,
-      "no_current_live_broadcast": 63,
+      "included": 43,
+      "no_current_live_broadcast": 60,
       "no_streams_tab": 12
     },
     "stages": {
       "listing": 103,
-      "inclusion": 40
+      "inclusion": 43
     },
     "codes": {
       "other_extraction_error": 13
@@ -1316,17 +1316,17 @@
   },
   "iptv_discovery": {
     "schema_version": 1,
-    "generated_at_utc": "2026-12-06T03:21:10.310928+00:00",
+    "generated_at_utc": "2026-12-06T13:41:15.786379+00:00",
     "catalogs": [
       {
         "id": "iptv_org_channels",
         "status": "ok",
-        "entries": 32004
+        "entries": 32036
       },
       {
         "id": "iptv_org_feeds",
         "status": "ok",
-        "entries": 45609
+        "entries": 45642
       },
       {
         "id": "iptv_org_tamil",
@@ -1341,15 +1341,15 @@
     ],
     "candidate_channels": 89,
     "candidate_streams": 92,
-    "included": 55,
-    "omitted": 34,
+    "included": 53,
+    "omitted": 36,
     "reasons": {
       "dns_resolution_failed": 1,
-      "http_error": 8,
-      "included": 55,
+      "http_error": 10,
+      "included": 53,
       "network_error": 5,
       "no_accessible_variant": 20
     },
-    "added_to_all_live": 51
+    "added_to_all_live": 49
   }
 }
