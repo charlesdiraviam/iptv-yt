@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-08T18:42:21.197077+00:00",
-  "youtube_entries": 44,
+  "generated_at_utc": "2026-12-09T04:53:21.911149+00:00",
+  "youtube_entries": 41,
   "direct_entries": 4,
   "community_entries": 58,
   "playlists": [
     {
       "file": "tamil_youtube_live.m3u",
-      "entries": 18
+      "entries": 17
     },
     {
       "file": "australian_youtube_live.m3u",
@@ -14,31 +14,31 @@
     },
     {
       "file": "uk_youtube_live.m3u",
-      "entries": 7
+      "entries": 6
     },
     {
       "file": "us_youtube_live.m3u",
-      "entries": 14
+      "entries": 13
     },
     {
       "file": "tamil_australian_youtube_live.m3u",
-      "entries": 23
+      "entries": 22
     },
     {
       "file": "english_youtube_live.m3u",
-      "entries": 21
+      "entries": 19
     },
     {
       "file": "all_youtube_live.m3u",
-      "entries": 44
+      "entries": 41
     },
     {
       "file": "all_live.m3u",
-      "entries": 102
+      "entries": 99
     },
     {
       "file": "tamil_live.m3u",
-      "entries": 76
+      "entries": 75
     },
     {
       "file": "tamil_broadcaster_live.m3u",
@@ -145,7 +145,7 @@
       "name": "Zee Tamil News",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "Chanakyaa",
@@ -505,7 +505,7 @@
       "name": "ITV News",
       "region": "UK",
       "group": "News",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "Channel 4 News",
@@ -637,7 +637,7 @@
       "name": "PBS NewsHour",
       "region": "US",
       "group": "News",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "Fox News",
@@ -1302,13 +1302,13 @@
   ],
   "youtube_diagnostics": {
     "statuses": {
-      "included": 44,
-      "no_current_live_broadcast": 59,
+      "included": 41,
+      "no_current_live_broadcast": 62,
       "no_streams_tab": 12
     },
     "stages": {
       "listing": 103,
-      "inclusion": 44
+      "inclusion": 41
     },
     "codes": {
       "other_extraction_error": 13
@@ -1316,7 +1316,7 @@
   },
   "iptv_discovery": {
     "schema_version": 1,
-    "generated_at_utc": "2026-12-08T18:43:34.216495+00:00",
+    "generated_at_utc": "2026-12-09T04:54:36.994823+00:00",
     "catalogs": [
       {
         "id": "iptv_org_channels",
