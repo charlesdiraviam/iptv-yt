@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-09T21:15:29.597736+00:00",
-  "youtube_entries": 44,
+  "generated_at_utc": "2026-12-10T10:30:49.632114+00:00",
+  "youtube_entries": 45,
   "direct_entries": 4,
-  "community_entries": 55,
+  "community_entries": 56,
   "playlists": [
     {
       "file": "tamil_youtube_live.m3u",
-      "entries": 19
+      "entries": 20
     },
     {
       "file": "australian_youtube_live.m3u",
@@ -22,7 +22,7 @@
     },
     {
       "file": "tamil_australian_youtube_live.m3u",
-      "entries": 24
+      "entries": 25
     },
     {
       "file": "english_youtube_live.m3u",
@@ -30,7 +30,7 @@
     },
     {
       "file": "all_youtube_live.m3u",
-      "entries": 44
+      "entries": 45
     },
     {
       "file": "all_live.m3u",
@@ -46,7 +46,7 @@
     },
     {
       "file": "tamil_iptv_live.m3u",
-      "entries": 55
+      "entries": 56
     }
   ],
   "legacy_playlists": [],
@@ -97,7 +97,7 @@
       "name": "Dinamalar",
       "region": "Tamil",
       "group": "News",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "News18 Tamil Nadu",
@@ -967,7 +967,7 @@
       "name": "Makkal TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "Marutam TV",
@@ -1015,7 +1015,7 @@
       "name": "NTC TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "Nambikkai TV",
@@ -1027,7 +1027,7 @@
       "name": "News18 Tamil Nadu",
       "region": "Tamil",
       "group": "News",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "News 7 Tamil",
@@ -1051,7 +1051,7 @@
       "name": "Nijam TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "OM TV",
@@ -1213,7 +1213,7 @@
       "name": "Tamil Janam",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "TamilVision-TV",
@@ -1302,13 +1302,13 @@
   ],
   "youtube_diagnostics": {
     "statuses": {
-      "included": 44,
-      "no_current_live_broadcast": 59,
+      "included": 45,
+      "no_current_live_broadcast": 58,
       "no_streams_tab": 12
     },
     "stages": {
       "listing": 103,
-      "inclusion": 44
+      "inclusion": 45
     },
     "codes": {
       "other_extraction_error": 13
@@ -1316,7 +1316,7 @@
   },
   "iptv_discovery": {
     "schema_version": 1,
-    "generated_at_utc": "2026-12-09T21:16:48.075097+00:00",
+    "generated_at_utc": "2026-12-10T10:32:05.874738+00:00",
     "catalogs": [
       {
         "id": "iptv_org_channels",
@@ -1341,15 +1341,16 @@
     ],
     "candidate_channels": 89,
     "candidate_streams": 92,
-    "included": 55,
-    "omitted": 34,
+    "included": 56,
+    "omitted": 33,
     "reasons": {
       "dns_resolution_failed": 1,
-      "http_error": 7,
-      "included": 55,
-      "network_error": 6,
-      "no_accessible_variant": 20
+      "http_error": 4,
+      "included": 56,
+      "network_error": 8,
+      "no_accessible_variant": 19,
+      "not_an_hls_manifest": 1
     },
-    "added_to_all_live": 52
+    "added_to_all_live": 51
   }
 }
