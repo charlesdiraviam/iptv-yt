@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-11T05:59:00.845156+00:00",
-  "youtube_entries": 44,
+  "generated_at_utc": "2026-12-11T23:42:02.698566+00:00",
+  "youtube_entries": 43,
   "direct_entries": 4,
   "community_entries": 55,
   "playlists": [
     {
       "file": "tamil_youtube_live.m3u",
-      "entries": 19
+      "entries": 17
     },
     {
       "file": "australian_youtube_live.m3u",
@@ -18,19 +18,19 @@
     },
     {
       "file": "us_youtube_live.m3u",
-      "entries": 13
+      "entries": 14
     },
     {
       "file": "tamil_australian_youtube_live.m3u",
-      "entries": 24
+      "entries": 22
     },
     {
       "file": "english_youtube_live.m3u",
-      "entries": 20
+      "entries": 21
     },
     {
       "file": "all_youtube_live.m3u",
-      "entries": 44
+      "entries": 43
     },
     {
       "file": "all_live.m3u",
@@ -38,7 +38,7 @@
     },
     {
       "file": "tamil_live.m3u",
-      "entries": 73
+      "entries": 72
     },
     {
       "file": "tamil_broadcaster_live.m3u",
@@ -97,7 +97,7 @@
       "name": "Dinamalar",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "News18 Tamil Nadu",
@@ -145,7 +145,7 @@
       "name": "Zee Tamil News",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "Chanakyaa",
@@ -637,7 +637,7 @@
       "name": "PBS NewsHour",
       "region": "US",
       "group": "News",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "Fox News",
@@ -877,7 +877,7 @@
       "name": "Hosanna TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "IBC Bakthi",
@@ -1027,7 +1027,7 @@
       "name": "News18 Tamil Nadu",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "News 7 Tamil",
@@ -1057,7 +1057,7 @@
       "name": "OM TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Oli TV",
@@ -1207,7 +1207,7 @@
       "name": "Suriyan TV",
       "region": "Tamil",
       "group": "Cinema",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "Tamil Janam",
@@ -1302,13 +1302,13 @@
   ],
   "youtube_diagnostics": {
     "statuses": {
-      "included": 44,
-      "no_current_live_broadcast": 59,
+      "included": 43,
+      "no_current_live_broadcast": 60,
       "no_streams_tab": 12
     },
     "stages": {
       "listing": 103,
-      "inclusion": 44
+      "inclusion": 43
     },
     "codes": {
       "other_extraction_error": 13
@@ -1316,17 +1316,17 @@
   },
   "iptv_discovery": {
     "schema_version": 1,
-    "generated_at_utc": "2026-12-11T06:00:09.619679+00:00",
+    "generated_at_utc": "2026-12-11T23:43:11.116239+00:00",
     "catalogs": [
       {
         "id": "iptv_org_channels",
         "status": "ok",
-        "entries": 32070
+        "entries": 32121
       },
       {
         "id": "iptv_org_feeds",
         "status": "ok",
-        "entries": 45688
+        "entries": 45744
       },
       {
         "id": "iptv_org_tamil",
@@ -1345,12 +1345,12 @@
     "omitted": 34,
     "reasons": {
       "dns_resolution_failed": 1,
-      "http_error": 6,
+      "http_error": 5,
       "included": 55,
       "network_error": 7,
-      "no_accessible_variant": 19,
+      "no_accessible_variant": 20,
       "not_an_hls_manifest": 1
     },
-    "added_to_all_live": 50
+    "added_to_all_live": 51
   }
 }
