@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-10T10:30:49.632114+00:00",
-  "youtube_entries": 45,
+  "generated_at_utc": "2026-12-11T05:59:00.845156+00:00",
+  "youtube_entries": 44,
   "direct_entries": 4,
-  "community_entries": 56,
+  "community_entries": 55,
   "playlists": [
     {
       "file": "tamil_youtube_live.m3u",
-      "entries": 20
+      "entries": 19
     },
     {
       "file": "australian_youtube_live.m3u",
@@ -14,15 +14,15 @@
     },
     {
       "file": "uk_youtube_live.m3u",
-      "entries": 6
+      "entries": 7
     },
     {
       "file": "us_youtube_live.m3u",
-      "entries": 14
+      "entries": 13
     },
     {
       "file": "tamil_australian_youtube_live.m3u",
-      "entries": 25
+      "entries": 24
     },
     {
       "file": "english_youtube_live.m3u",
@@ -30,15 +30,15 @@
     },
     {
       "file": "all_youtube_live.m3u",
-      "entries": 45
+      "entries": 44
     },
     {
       "file": "all_live.m3u",
-      "entries": 100
+      "entries": 98
     },
     {
       "file": "tamil_live.m3u",
-      "entries": 75
+      "entries": 73
     },
     {
       "file": "tamil_broadcaster_live.m3u",
@@ -46,7 +46,7 @@
     },
     {
       "file": "tamil_iptv_live.m3u",
-      "entries": 56
+      "entries": 55
     }
   ],
   "legacy_playlists": [],
@@ -187,7 +187,7 @@
       "name": "Pattampoochi",
       "region": "Tamil",
       "group": "Kids",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "ChuChuTV Tamil",
@@ -517,7 +517,7 @@
       "name": "BBC Earth",
       "region": "UK",
       "group": "Entertainment",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "Mr Bean",
@@ -637,7 +637,7 @@
       "name": "PBS NewsHour",
       "region": "US",
       "group": "News",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "Fox News",
@@ -877,7 +877,7 @@
       "name": "Hosanna TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "IBC Bakthi",
@@ -1207,13 +1207,13 @@
       "name": "Suriyan TV",
       "region": "Tamil",
       "group": "Cinema",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Tamil Janam",
       "region": "Tamil",
       "group": "News",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "TamilVision-TV",
@@ -1302,13 +1302,13 @@
   ],
   "youtube_diagnostics": {
     "statuses": {
-      "included": 45,
-      "no_current_live_broadcast": 58,
+      "included": 44,
+      "no_current_live_broadcast": 59,
       "no_streams_tab": 12
     },
     "stages": {
       "listing": 103,
-      "inclusion": 45
+      "inclusion": 44
     },
     "codes": {
       "other_extraction_error": 13
@@ -1316,7 +1316,7 @@
   },
   "iptv_discovery": {
     "schema_version": 1,
-    "generated_at_utc": "2026-12-10T10:32:05.874738+00:00",
+    "generated_at_utc": "2026-12-11T06:00:09.619679+00:00",
     "catalogs": [
       {
         "id": "iptv_org_channels",
@@ -1341,16 +1341,16 @@
     ],
     "candidate_channels": 89,
     "candidate_streams": 92,
-    "included": 56,
-    "omitted": 33,
+    "included": 55,
+    "omitted": 34,
     "reasons": {
       "dns_resolution_failed": 1,
-      "http_error": 4,
-      "included": 56,
-      "network_error": 8,
+      "http_error": 6,
+      "included": 55,
+      "network_error": 7,
       "no_accessible_variant": 19,
       "not_an_hls_manifest": 1
     },
-    "added_to_all_live": 51
+    "added_to_all_live": 50
   }
 }
