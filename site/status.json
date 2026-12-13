@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-12T14:55:46.948536+00:00",
-  "youtube_entries": 44,
-  "direct_entries": 4,
-  "community_entries": 55,
+  "generated_at_utc": "2026-12-13T06:31:24.241756+00:00",
+  "youtube_entries": 43,
+  "direct_entries": 3,
+  "community_entries": 56,
   "playlists": [
     {
       "file": "tamil_youtube_live.m3u",
-      "entries": 20
+      "entries": 18
     },
     {
       "file": "australian_youtube_live.m3u",
@@ -14,7 +14,7 @@
     },
     {
       "file": "uk_youtube_live.m3u",
-      "entries": 6
+      "entries": 7
     },
     {
       "file": "us_youtube_live.m3u",
@@ -22,19 +22,19 @@
     },
     {
       "file": "tamil_australian_youtube_live.m3u",
-      "entries": 25
+      "entries": 23
     },
     {
       "file": "english_youtube_live.m3u",
-      "entries": 19
+      "entries": 20
     },
     {
       "file": "all_youtube_live.m3u",
-      "entries": 44
+      "entries": 43
     },
     {
       "file": "all_live.m3u",
-      "entries": 98
+      "entries": 99
     },
     {
       "file": "tamil_live.m3u",
@@ -42,11 +42,11 @@
     },
     {
       "file": "tamil_broadcaster_live.m3u",
-      "entries": 4
+      "entries": 3
     },
     {
       "file": "tamil_iptv_live.m3u",
-      "entries": 55
+      "entries": 56
     }
   ],
   "legacy_playlists": [],
@@ -175,7 +175,7 @@
       "name": "DD Tamil News",
       "region": "Tamil",
       "group": "News",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "Tridev Tamil Rhymes",
@@ -253,7 +253,7 @@
       "name": "Puthuyugam TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "no_current_live_broadcast"
     },
     {
       "name": "Peppers TV",
@@ -481,7 +481,7 @@
       "name": "Sky News",
       "region": "UK",
       "group": "News",
-      "status": "no_current_live_broadcast"
+      "status": "included"
     },
     {
       "name": "BBC News",
@@ -757,7 +757,7 @@
       "name": "IBC Tamil TV",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Tamil Vision HD (TVI HD)",
@@ -889,7 +889,7 @@
       "name": "IBC Tamil",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Imai TV",
@@ -937,7 +937,7 @@
       "name": "MK Six",
       "region": "Tamil",
       "group": "Entertainment",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "M Nadu TV",
@@ -1141,7 +1141,7 @@
       "name": "Sana Plus",
       "region": "Tamil",
       "group": "Music",
-      "status": "included"
+      "status": "omitted"
     },
     {
       "name": "Sana TV",
@@ -1207,7 +1207,7 @@
       "name": "Suriyan TV",
       "region": "Tamil",
       "group": "Cinema",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "Tamil Janam",
@@ -1273,7 +1273,7 @@
       "name": "Vaanavil TV",
       "region": "Tamil",
       "group": "Music",
-      "status": "omitted"
+      "status": "included"
     },
     {
       "name": "Velicham TV",
@@ -1292,23 +1292,17 @@
       "region": "Tamil",
       "group": "Entertainment",
       "status": "included"
-    },
-    {
-      "name": "Win TV",
-      "region": "Tamil",
-      "group": "Entertainment",
-      "status": "omitted"
     }
   ],
   "youtube_diagnostics": {
     "statuses": {
-      "included": 44,
-      "no_current_live_broadcast": 59,
+      "included": 43,
+      "no_current_live_broadcast": 60,
       "no_streams_tab": 12
     },
     "stages": {
       "listing": 103,
-      "inclusion": 44
+      "inclusion": 43
     },
     "codes": {
       "other_extraction_error": 13
@@ -1316,7 +1310,7 @@
   },
   "iptv_discovery": {
     "schema_version": 1,
-    "generated_at_utc": "2026-12-12T14:56:54.555846+00:00",
+    "generated_at_utc": "2026-12-13T06:32:37.855460+00:00",
     "catalogs": [
       {
         "id": "iptv_org_channels",
@@ -1331,7 +1325,7 @@
       {
         "id": "iptv_org_tamil",
         "status": "ok",
-        "entries": 102
+        "entries": 99
       },
       {
         "id": "free_tv",
@@ -1339,17 +1333,17 @@
         "entries": 2190
       }
     ],
-    "candidate_channels": 89,
-    "candidate_streams": 92,
-    "included": 55,
-    "omitted": 34,
+    "candidate_channels": 88,
+    "candidate_streams": 91,
+    "included": 56,
+    "omitted": 32,
     "reasons": {
       "dns_resolution_failed": 1,
-      "http_error": 6,
-      "included": 55,
-      "network_error": 7,
-      "no_accessible_variant": 20
+      "http_error": 4,
+      "included": 56,
+      "network_error": 8,
+      "no_accessible_variant": 19
     },
-    "added_to_all_live": 50
+    "added_to_all_live": 53
   }
 }
